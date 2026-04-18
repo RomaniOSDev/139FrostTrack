@@ -3,33 +3,97 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		303AB14F2F937494003AE63D /* DateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB11F2F937494003AE63D /* DateFormatters.swift */; };
+		303AB1502F937494003AE63D /* ElementEditCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1202F937494003AE63D /* ElementEditCard.swift */; };
+		303AB1512F937494003AE63D /* ElementRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1212F937494003AE63D /* ElementRow.swift */; };
+		303AB1522F937494003AE63D /* GoalCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1222F937494003AE63D /* GoalCard.swift */; };
+		303AB1532F937494003AE63D /* RecordCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1232F937494003AE63D /* RecordCard.swift */; };
+		303AB1542F937494003AE63D /* SessionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1242F937494003AE63D /* SessionCard.swift */; };
+		303AB1552F937494003AE63D /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1252F937494003AE63D /* StatCard.swift */; };
+		303AB1562F937494003AE63D /* Color+Frost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1272F937494003AE63D /* Color+Frost.swift */; };
+		303AB1572F937494003AE63D /* FrostChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1282F937494003AE63D /* FrostChrome.swift */; };
+		303AB1582F937494003AE63D /* ElementDifficulty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12A2F937494003AE63D /* ElementDifficulty.swift */; };
+		303AB1592F937494003AE63D /* ElementType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12B2F937494003AE63D /* ElementType.swift */; };
+		303AB15A2F937494003AE63D /* FrostTrackExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12C2F937494003AE63D /* FrostTrackExternalLink.swift */; };
+		303AB15B2F937494003AE63D /* IceElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12D2F937494003AE63D /* IceElement.swift */; };
+		303AB15C2F937494003AE63D /* IceGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12E2F937494003AE63D /* IceGoal.swift */; };
+		303AB15D2F937494003AE63D /* IceRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB12F2F937494003AE63D /* IceRecord.swift */; };
+		303AB15E2F937494003AE63D /* IceSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1302F937494003AE63D /* IceSession.swift */; };
+		303AB15F2F937494003AE63D /* IceVenueType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1312F937494003AE63D /* IceVenueType.swift */; };
+		303AB1602F937494003AE63D /* JumpType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1322F937494003AE63D /* JumpType.swift */; };
+		303AB1612F937494003AE63D /* SportType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1332F937494003AE63D /* SportType.swift */; };
+		303AB1622F937494003AE63D /* TrainingTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1342F937494003AE63D /* TrainingTemplate.swift */; };
+		303AB1632F937494003AE63D /* FrostTrackViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1362F937494003AE63D /* FrostTrackViewModel.swift */; };
+		303AB1642F937494003AE63D /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1382F937494003AE63D /* AddGoalView.swift */; };
+		303AB1652F937494003AE63D /* AddRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1392F937494003AE63D /* AddRecordView.swift */; };
+		303AB1662F937494003AE63D /* AddSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13A2F937494003AE63D /* AddSessionView.swift */; };
+		303AB1672F937494003AE63D /* ElementHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13B2F937494003AE63D /* ElementHistoryView.swift */; };
+		303AB1682F937494003AE63D /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13C2F937494003AE63D /* GoalsView.swift */; };
+		303AB1692F937494003AE63D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13D2F937494003AE63D /* HomeView.swift */; };
+		303AB16A2F937494003AE63D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13E2F937494003AE63D /* OnboardingView.swift */; };
+		303AB16B2F937494003AE63D /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB13F2F937494003AE63D /* RecordsView.swift */; };
+		303AB16C2F937494003AE63D /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1402F937494003AE63D /* SessionDetailView.swift */; };
+		303AB16D2F937494003AE63D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1412F937494003AE63D /* SettingsView.swift */; };
+		303AB16E2F937494003AE63D /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1422F937494003AE63D /* StatsView.swift */; };
+		303AB16F2F937494003AE63D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1442F937494003AE63D /* AppDelegate.swift */; };
+		303AB1702F937494003AE63D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB1462F937494003AE63D /* ContentView.swift */; };
+		303AB1712F937494003AE63D /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB14C2F937494003AE63D /* SceneDelegate.swift */; };
+		303AB1722F937494003AE63D /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303AB14D2F937494003AE63D /* ViewController.swift */; };
+		303AB1732F937494003AE63D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303AB1452F937494003AE63D /* Assets.xcassets */; };
+		303AB1752F937494003AE63D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB1492F937494003AE63D /* LaunchScreen.storyboard */; };
+		303AB1762F937494003AE63D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB14B2F937494003AE63D /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		0D0FDC8B8E252F9149B2B3D9 /* Pods_139FrostTrack.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_139FrostTrack.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		303AB11F2F937494003AE63D /* DateFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatters.swift; sourceTree = "<group>"; };
+		303AB1202F937494003AE63D /* ElementEditCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementEditCard.swift; sourceTree = "<group>"; };
+		303AB1212F937494003AE63D /* ElementRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementRow.swift; sourceTree = "<group>"; };
+		303AB1222F937494003AE63D /* GoalCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCard.swift; sourceTree = "<group>"; };
+		303AB1232F937494003AE63D /* RecordCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordCard.swift; sourceTree = "<group>"; };
+		303AB1242F937494003AE63D /* SessionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCard.swift; sourceTree = "<group>"; };
+		303AB1252F937494003AE63D /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		303AB1272F937494003AE63D /* Color+Frost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Frost.swift"; sourceTree = "<group>"; };
+		303AB1282F937494003AE63D /* FrostChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostChrome.swift; sourceTree = "<group>"; };
+		303AB12A2F937494003AE63D /* ElementDifficulty.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementDifficulty.swift; sourceTree = "<group>"; };
+		303AB12B2F937494003AE63D /* ElementType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementType.swift; sourceTree = "<group>"; };
+		303AB12C2F937494003AE63D /* FrostTrackExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackExternalLink.swift; sourceTree = "<group>"; };
+		303AB12D2F937494003AE63D /* IceElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceElement.swift; sourceTree = "<group>"; };
+		303AB12E2F937494003AE63D /* IceGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceGoal.swift; sourceTree = "<group>"; };
+		303AB12F2F937494003AE63D /* IceRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceRecord.swift; sourceTree = "<group>"; };
+		303AB1302F937494003AE63D /* IceSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceSession.swift; sourceTree = "<group>"; };
+		303AB1312F937494003AE63D /* IceVenueType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IceVenueType.swift; sourceTree = "<group>"; };
+		303AB1322F937494003AE63D /* JumpType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JumpType.swift; sourceTree = "<group>"; };
+		303AB1332F937494003AE63D /* SportType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportType.swift; sourceTree = "<group>"; };
+		303AB1342F937494003AE63D /* TrainingTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingTemplate.swift; sourceTree = "<group>"; };
+		303AB1362F937494003AE63D /* FrostTrackViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackViewModel.swift; sourceTree = "<group>"; };
+		303AB1382F937494003AE63D /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGoalView.swift; sourceTree = "<group>"; };
+		303AB1392F937494003AE63D /* AddRecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRecordView.swift; sourceTree = "<group>"; };
+		303AB13A2F937494003AE63D /* AddSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSessionView.swift; sourceTree = "<group>"; };
+		303AB13B2F937494003AE63D /* ElementHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElementHistoryView.swift; sourceTree = "<group>"; };
+		303AB13C2F937494003AE63D /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		303AB13D2F937494003AE63D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		303AB13E2F937494003AE63D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		303AB13F2F937494003AE63D /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+		303AB1402F937494003AE63D /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDetailView.swift; sourceTree = "<group>"; };
+		303AB1412F937494003AE63D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		303AB1422F937494003AE63D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		303AB1442F937494003AE63D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		303AB1452F937494003AE63D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		303AB1462F937494003AE63D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		303AB1472F937494003AE63D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		303AB1482F937494003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		303AB14A2F937494003AE63D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		303AB14C2F937494003AE63D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		303AB14D2F937494003AE63D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		30543BB22F911D9E000323B9 /* 139FrostTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 139FrostTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		628ABD46F1829EE9973068D0 /* Pods-139FrostTrack.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-139FrostTrack.release.xcconfig"; path = "Target Support Files/Pods-139FrostTrack/Pods-139FrostTrack.release.xcconfig"; sourceTree = "<group>"; };
+		805A1C8B0AE2A620EC9F285A /* Pods-139FrostTrack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-139FrostTrack.debug.xcconfig"; path = "Target Support Files/Pods-139FrostTrack/Pods-139FrostTrack.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		30543BC42F911D9F000323B9 /* Exceptions for "139FrostTrack" folder in "139FrostTrack" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 30543BB12F911D9E000323B9 /* 139FrostTrack */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		30543BB42F911D9E000323B9 /* 139FrostTrack */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				30543BC42F911D9F000323B9 /* Exceptions for "139FrostTrack" folder in "139FrostTrack" target */,
-			);
-			path = 139FrostTrack;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		30543BAF2F911D9E000323B9 /* Frameworks */ = {
@@ -42,11 +106,100 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		303AB1262F937494003AE63D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				303AB11F2F937494003AE63D /* DateFormatters.swift */,
+				303AB1202F937494003AE63D /* ElementEditCard.swift */,
+				303AB1212F937494003AE63D /* ElementRow.swift */,
+				303AB1222F937494003AE63D /* GoalCard.swift */,
+				303AB1232F937494003AE63D /* RecordCard.swift */,
+				303AB1242F937494003AE63D /* SessionCard.swift */,
+				303AB1252F937494003AE63D /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		303AB1292F937494003AE63D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				303AB1272F937494003AE63D /* Color+Frost.swift */,
+				303AB1282F937494003AE63D /* FrostChrome.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		303AB1352F937494003AE63D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				303AB12A2F937494003AE63D /* ElementDifficulty.swift */,
+				303AB12B2F937494003AE63D /* ElementType.swift */,
+				303AB12C2F937494003AE63D /* FrostTrackExternalLink.swift */,
+				303AB12D2F937494003AE63D /* IceElement.swift */,
+				303AB12E2F937494003AE63D /* IceGoal.swift */,
+				303AB12F2F937494003AE63D /* IceRecord.swift */,
+				303AB1302F937494003AE63D /* IceSession.swift */,
+				303AB1312F937494003AE63D /* IceVenueType.swift */,
+				303AB1322F937494003AE63D /* JumpType.swift */,
+				303AB1332F937494003AE63D /* SportType.swift */,
+				303AB1342F937494003AE63D /* TrainingTemplate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		303AB1372F937494003AE63D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				303AB1362F937494003AE63D /* FrostTrackViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		303AB1432F937494003AE63D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				303AB1382F937494003AE63D /* AddGoalView.swift */,
+				303AB1392F937494003AE63D /* AddRecordView.swift */,
+				303AB13A2F937494003AE63D /* AddSessionView.swift */,
+				303AB13B2F937494003AE63D /* ElementHistoryView.swift */,
+				303AB13C2F937494003AE63D /* GoalsView.swift */,
+				303AB13D2F937494003AE63D /* HomeView.swift */,
+				303AB13E2F937494003AE63D /* OnboardingView.swift */,
+				303AB13F2F937494003AE63D /* RecordsView.swift */,
+				303AB1402F937494003AE63D /* SessionDetailView.swift */,
+				303AB1412F937494003AE63D /* SettingsView.swift */,
+				303AB1422F937494003AE63D /* StatsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		303AB14E2F937494003AE63D /* 139FrostTrack */ = {
+			isa = PBXGroup;
+			children = (
+				303AB1262F937494003AE63D /* Components */,
+				303AB1292F937494003AE63D /* Extensions */,
+				303AB1352F937494003AE63D /* Models */,
+				303AB1372F937494003AE63D /* ViewModels */,
+				303AB1432F937494003AE63D /* Views */,
+				303AB1442F937494003AE63D /* AppDelegate.swift */,
+				303AB1452F937494003AE63D /* Assets.xcassets */,
+				303AB1462F937494003AE63D /* ContentView.swift */,
+				303AB1472F937494003AE63D /* Info.plist */,
+				303AB1492F937494003AE63D /* LaunchScreen.storyboard */,
+				303AB14B2F937494003AE63D /* Main.storyboard */,
+				303AB14C2F937494003AE63D /* SceneDelegate.swift */,
+				303AB14D2F937494003AE63D /* ViewController.swift */,
+			);
+			path = 139FrostTrack;
+			sourceTree = "<group>";
+		};
 		30543BA92F911D9E000323B9 = {
 			isa = PBXGroup;
 			children = (
-				30543BB42F911D9E000323B9 /* 139FrostTrack */,
+				303AB14E2F937494003AE63D /* 139FrostTrack */,
 				30543BB32F911D9E000323B9 /* Products */,
+				D0E1B185E9514C7D67365ABF /* Pods */,
+				834F382B1F43C43401FE3FFE /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +211,23 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		834F382B1F43C43401FE3FFE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0D0FDC8B8E252F9149B2B3D9 /* Pods_139FrostTrack.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D0E1B185E9514C7D67365ABF /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				805A1C8B0AE2A620EC9F285A /* Pods-139FrostTrack.debug.xcconfig */,
+				628ABD46F1829EE9973068D0 /* Pods-139FrostTrack.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +235,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 30543BC52F911D9F000323B9 /* Build configuration list for PBXNativeTarget "139FrostTrack" */;
 			buildPhases = (
+				B66151B82BD02373DD811F07 /* [CP] Check Pods Manifest.lock */,
 				30543BAE2F911D9E000323B9 /* Sources */,
 				30543BAF2F911D9E000323B9 /* Frameworks */,
 				30543BB02F911D9E000323B9 /* Resources */,
@@ -73,12 +244,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				30543BB42F911D9E000323B9 /* 139FrostTrack */,
-			);
 			name = 139FrostTrack;
-			packageProductDependencies = (
-			);
 			productName = 139FrostTrack;
 			productReference = 30543BB22F911D9E000323B9 /* 139FrostTrack.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +265,7 @@
 				};
 			};
 			buildConfigurationList = 30543BAD2F911D9E000323B9 /* Build configuration list for PBXProject "139FrostTrack" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +273,6 @@
 				Base,
 			);
 			mainGroup = 30543BA92F911D9E000323B9;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 30543BB32F911D9E000323B9 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +287,108 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				303AB1732F937494003AE63D /* Assets.xcassets in Resources */,
+				303AB1752F937494003AE63D /* LaunchScreen.storyboard in Resources */,
+				303AB1762F937494003AE63D /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B66151B82BD02373DD811F07 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-139FrostTrack-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		30543BAE2F911D9E000323B9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				303AB14F2F937494003AE63D /* DateFormatters.swift in Sources */,
+				303AB1502F937494003AE63D /* ElementEditCard.swift in Sources */,
+				303AB1512F937494003AE63D /* ElementRow.swift in Sources */,
+				303AB1522F937494003AE63D /* GoalCard.swift in Sources */,
+				303AB1532F937494003AE63D /* RecordCard.swift in Sources */,
+				303AB1542F937494003AE63D /* SessionCard.swift in Sources */,
+				303AB1552F937494003AE63D /* StatCard.swift in Sources */,
+				303AB1562F937494003AE63D /* Color+Frost.swift in Sources */,
+				303AB1572F937494003AE63D /* FrostChrome.swift in Sources */,
+				303AB1582F937494003AE63D /* ElementDifficulty.swift in Sources */,
+				303AB1592F937494003AE63D /* ElementType.swift in Sources */,
+				303AB15A2F937494003AE63D /* FrostTrackExternalLink.swift in Sources */,
+				303AB15B2F937494003AE63D /* IceElement.swift in Sources */,
+				303AB15C2F937494003AE63D /* IceGoal.swift in Sources */,
+				303AB15D2F937494003AE63D /* IceRecord.swift in Sources */,
+				303AB15E2F937494003AE63D /* IceSession.swift in Sources */,
+				303AB15F2F937494003AE63D /* IceVenueType.swift in Sources */,
+				303AB1602F937494003AE63D /* JumpType.swift in Sources */,
+				303AB1612F937494003AE63D /* SportType.swift in Sources */,
+				303AB1622F937494003AE63D /* TrainingTemplate.swift in Sources */,
+				303AB1632F937494003AE63D /* FrostTrackViewModel.swift in Sources */,
+				303AB1642F937494003AE63D /* AddGoalView.swift in Sources */,
+				303AB1652F937494003AE63D /* AddRecordView.swift in Sources */,
+				303AB1662F937494003AE63D /* AddSessionView.swift in Sources */,
+				303AB1672F937494003AE63D /* ElementHistoryView.swift in Sources */,
+				303AB1682F937494003AE63D /* GoalsView.swift in Sources */,
+				303AB1692F937494003AE63D /* HomeView.swift in Sources */,
+				303AB16A2F937494003AE63D /* OnboardingView.swift in Sources */,
+				303AB16B2F937494003AE63D /* RecordsView.swift in Sources */,
+				303AB16C2F937494003AE63D /* SessionDetailView.swift in Sources */,
+				303AB16D2F937494003AE63D /* SettingsView.swift in Sources */,
+				303AB16E2F937494003AE63D /* StatsView.swift in Sources */,
+				303AB16F2F937494003AE63D /* AppDelegate.swift in Sources */,
+				303AB1702F937494003AE63D /* ContentView.swift in Sources */,
+				303AB1712F937494003AE63D /* SceneDelegate.swift in Sources */,
+				303AB1722F937494003AE63D /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		303AB1492F937494003AE63D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303AB1482F937494003AE63D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		303AB14B2F937494003AE63D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				303AB14A2F937494003AE63D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		30543BC62F911D9F000323B9 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 805A1C8B0AE2A620EC9F285A /* Pods-139FrostTrack.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +396,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 139FrostTrack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FrostTrack: Skating sessions";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-39FrostTrack";
+				PRODUCT_BUNDLE_IDENTIFIER = com.jon.fr0sttr3cksk9t4ngs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		30543BC72F911D9F000323B9 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 628ABD46F1829EE9973068D0 /* Pods-139FrostTrack.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +434,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 139FrostTrack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FrostTrack: Skating sessions";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-39FrostTrack";
+				PRODUCT_BUNDLE_IDENTIFIER = com.jon.fr0sttr3cksk9t4ngs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
