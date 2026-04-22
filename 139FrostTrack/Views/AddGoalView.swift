@@ -59,6 +59,7 @@ struct AddGoalView: View {
                 }
                 .scrollContentBackground(.hidden)
                 .foregroundColor(.frostTextPrimary)
+                .frostConstrainedFormLayout()
             }
             .navigationTitle("New Goal")
             .navigationBarTitleDisplayMode(.inline)

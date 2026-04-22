@@ -1,12 +1,18 @@
 import SwiftUI
 
 struct HomeView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
     @ObservedObject var viewModel: FrostTrackViewModel
     var onOpenStatistics: () -> Void = {}
     var onOpenGoals: () -> Void = {}
 
     @State private var showAddSession = false
     @State private var selectedSession: IceSession?
+
+    private var weekBarHeight: CGFloat { horizontalSizeClass == .regular ? 56 : 44 }
+    private var todayProgressRing: CGFloat { horizontalSizeClass == .regular ? 64 : 56 }
+    private var fabTrailing: CGFloat { horizontalSizeClass == .regular ? 32 : 16 }
 
     private var greeting: String {
         let hour = Calendar.current.component(.hour, from: Date())
@@ -36,6 +42,7 @@ struct HomeView: View {
                         .padding(.top, 8)
                         .padding(.bottom, 100)
                     }
+                    .frostCenteredReadableContent()
                 }
 
                 logSessionButton
@@ -44,9 +51,11 @@ struct HomeView: View {
             .toolbarBackground(.hidden, for: .navigationBar)
             .sheet(isPresented: $showAddSession) {
                 AddSessionView(viewModel: viewModel)
+                    .frostSheetPresentation()
             }
             .sheet(item: $selectedSession) { session in
                 SessionDetailView(viewModel: viewModel, session: session)
+                    .frostSheetPresentation()
             }
         }
     }
@@ -111,6 +120,7 @@ struct HomeView: View {
                 }
                 .foregroundColor(.frostTextPrimary)
                 .frame(maxWidth: .infinity)
+                .frame(minHeight: 48)
                 .padding(.vertical, 12)
                 .frostSubtlePanel(cornerRadius: 14)
             }
@@ -127,6 +137,7 @@ struct HomeView: View {
             }
             .foregroundColor(.frostTextPrimary)
             .frame(maxWidth: .infinity)
+            .frame(minHeight: 48)
             .padding(.vertical, 12)
             .frostSubtlePanel(cornerRadius: 14)
         }
@@ -137,7 +148,7 @@ struct HomeView: View {
 
     private var statsGrid: some View {
         LazyVGrid(
-            columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)],
+            columns: FrostLayout.statGridColumns(horizontalSizeClass: horizontalSizeClass),
             spacing: 12
         ) {
             HomeMetricTile(
@@ -196,10 +207,10 @@ struct HomeView: View {
                                     endPoint: .bottom
                                 )
                             )
-                            .frame(height: 44)
+                            .frame(height: weekBarHeight)
                             .shadow(color: .black.opacity(0.2), radius: 3, y: 2)
                         Text(shortDayLabel(d.day))
-                            .font(.system(size: 10, weight: .medium, design: .rounded))
+                            .font(horizontalSizeClass == .regular ? .caption.weight(.semibold) : .system(size: 10, weight: .medium, design: .rounded))
                             .foregroundColor(.frostTextSecondary)
                     }
                     .frame(maxWidth: .infinity)
@@ -237,7 +248,7 @@ struct HomeView: View {
                 ZStack {
                     Circle()
                         .stroke(Color.frostBackground.opacity(0.5), lineWidth: 6)
-                        .frame(width: 56, height: 56)
+                        .frame(width: todayProgressRing, height: todayProgressRing)
                     Circle()
                         .trim(from: 0, to: viewModel.todayProgress)
                         .stroke(
@@ -247,11 +258,11 @@ struct HomeView: View {
                             ),
                             style: StrokeStyle(lineWidth: 6, lineCap: .round)
                         )
-                        .frame(width: 56, height: 56)
+                        .frame(width: todayProgressRing, height: todayProgressRing)
                         .rotationEffect(.degrees(-90))
                         .shadow(color: .frostAccent.opacity(0.35), radius: 4)
                     Text("\(viewModel.todayMinutes)")
-                        .font(.system(size: 14, weight: .bold, design: .rounded))
+                        .font(.system(size: horizontalSizeClass == .regular ? 16 : 14, weight: .bold, design: .rounded))
                         .foregroundColor(.frostTextPrimary)
                 }
             }
@@ -389,7 +400,7 @@ struct HomeView: View {
             .padding(.vertical, 14)
             .frostProminentCapsule()
         }
-        .padding(.trailing, 16)
+        .padding(.trailing, fabTrailing)
         .padding(.bottom, 12)
     }
 }
@@ -397,6 +408,8 @@ struct HomeView: View {
 // MARK: - Metric tile
 
 private struct HomeMetricTile: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
     let title: String
     let value: String
     let subtitle: String
@@ -423,7 +436,7 @@ private struct HomeMetricTile: View {
                 .font(.caption.weight(.medium))
                 .foregroundColor(.frostTextSecondary)
             Text(subtitle)
-                .font(.system(size: 10, weight: .medium))
+                .font(horizontalSizeClass == .regular ? .caption2.weight(.medium) : .system(size: 10, weight: .medium))
                 .foregroundColor(.frostTextSecondary.opacity(0.9))
                 .lineLimit(1)
         }

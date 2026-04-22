@@ -29,6 +29,7 @@ struct SettingsView: View {
                         )
                     }
                     .padding(16)
+                    .frostCenteredReadableContent()
                 }
             }
             .navigationTitle("Settings")
@@ -64,7 +65,8 @@ struct SettingsView: View {
                     .foregroundColor(.frostTextSecondary.opacity(0.8))
             }
             .padding(.horizontal, 16)
-            .padding(.vertical, 14)
+            .padding(.vertical, 16)
+            .frame(minHeight: 52)
             .frostPanel(cornerRadius: 16)
         }
         .buttonStyle(.plain)

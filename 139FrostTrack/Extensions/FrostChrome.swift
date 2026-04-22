@@ -163,3 +163,68 @@ extension View {
         modifier(FrostProminentButtonStyle())
     }
 }
+
+// MARK: - iPad / readable width
+
+enum FrostLayout {
+    static let readableContentMaxWidth: CGFloat = 720
+    static let formMaxWidth: CGFloat = 600
+
+    static func statGridColumns(horizontalSizeClass: UserInterfaceSizeClass?) -> [GridItem] {
+        if horizontalSizeClass == .regular {
+            return [
+                GridItem(.flexible(), spacing: 12),
+                GridItem(.flexible(), spacing: 12),
+                GridItem(.flexible(), spacing: 12),
+                GridItem(.flexible(), spacing: 12)
+            ]
+        }
+        return [
+            GridItem(.flexible(), spacing: 12),
+            GridItem(.flexible(), spacing: 12)
+        ]
+    }
+}
+
+struct FrostCenteredReadableContent: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    var maxWidth: CGFloat
+
+    func body(content: Content) -> some View {
+        HStack(alignment: .top, spacing: 0) {
+            Spacer(minLength: 0)
+            content
+                .frame(maxWidth: horizontalSizeClass == .regular ? maxWidth : .infinity, alignment: .top)
+            Spacer(minLength: 0)
+        }
+    }
+}
+
+struct FrostConstrainedFormLayout: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
+    func body(content: Content) -> some View {
+        HStack(alignment: .top, spacing: 0) {
+            Spacer(minLength: 0)
+            content
+                .frame(maxWidth: horizontalSizeClass == .regular ? FrostLayout.formMaxWidth : .infinity)
+            Spacer(minLength: 0)
+        }
+    }
+}
+
+extension View {
+    func frostCenteredReadableContent(maxWidth: CGFloat = FrostLayout.readableContentMaxWidth) -> some View {
+        modifier(FrostCenteredReadableContent(maxWidth: maxWidth))
+    }
+
+    func frostConstrainedFormLayout() -> some View {
+        modifier(FrostConstrainedFormLayout())
+    }
+
+    func frostSheetPresentation() -> some View {
+        self
+            .presentationDetents([.large])
+            .presentationDragIndicator(.visible)
+    }
+}

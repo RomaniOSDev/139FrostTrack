@@ -44,6 +44,7 @@ struct RecordsView: View {
                         }
                     }
                     .padding()
+                    .frostCenteredReadableContent()
                 }
             }
             .navigationTitle("Records")
@@ -53,6 +54,7 @@ struct RecordsView: View {
             .toolbarBackground(.visible, for: .navigationBar)
             .sheet(isPresented: $showAddRecord) {
                 AddRecordView(viewModel: viewModel)
+                    .frostSheetPresentation()
             }
         }
         .navigationViewStyle(.stack)

@@ -57,6 +57,7 @@ struct OnboardingView: View {
 
                 bottomChrome
             }
+            .frostCenteredReadableContent()
         }
     }
 

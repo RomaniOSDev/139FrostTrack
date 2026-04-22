@@ -15,6 +15,7 @@ struct ElementHistoryView: View {
                     .foregroundColor(.frostTextSecondary)
                     .multilineTextAlignment(.center)
                     .padding()
+                    .frostCenteredReadableContent()
             } else {
                 ScrollView(showsIndicators: false) {
                     VStack(alignment: .leading, spacing: 20) {
@@ -39,6 +40,7 @@ struct ElementHistoryView: View {
                         }
                     }
                     .padding()
+                    .frostCenteredReadableContent()
                 }
             }
         }

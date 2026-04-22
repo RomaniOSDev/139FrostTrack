@@ -51,6 +51,7 @@ struct GoalsView: View {
                         }
                     }
                     .padding()
+                    .frostCenteredReadableContent()
                 }
             }
             .navigationTitle("Goals")
@@ -60,6 +61,7 @@ struct GoalsView: View {
             .toolbarBackground(.visible, for: .navigationBar)
             .sheet(isPresented: $showAddGoal) {
                 AddGoalView(viewModel: viewModel)
+                    .frostSheetPresentation()
             }
         }
         .navigationViewStyle(.stack)

@@ -46,6 +46,7 @@ struct AddSessionView: View {
                 }
                 .scrollContentBackground(.hidden)
                 .foregroundColor(.frostTextPrimary)
+                .frostConstrainedFormLayout()
             }
             .navigationTitle(isEditing ? "Edit Session" : "New Session")
             .navigationBarTitleDisplayMode(.inline)

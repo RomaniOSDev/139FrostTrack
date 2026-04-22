@@ -42,6 +42,7 @@ struct AddRecordView: View {
                 }
                 .scrollContentBackground(.hidden)
                 .foregroundColor(.frostTextPrimary)
+                .frostConstrainedFormLayout()
             }
             .navigationTitle("New Record")
             .navigationBarTitleDisplayMode(.inline)

@@ -2,6 +2,7 @@ import SwiftUI
 import Charts
 
 struct StatsView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
 
     var body: some View {
@@ -37,6 +38,7 @@ struct StatsView: View {
                         .padding(.horizontal)
                     }
                     .padding(.bottom, 40)
+                    .frostCenteredReadableContent()
                 }
             }
             .navigationTitle("Statistics")
@@ -73,7 +75,7 @@ struct StatsView: View {
     // MARK: - Overview grid
 
     private var overviewGrid: some View {
-        LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
+        LazyVGrid(columns: FrostLayout.statGridColumns(horizontalSizeClass: horizontalSizeClass), spacing: 12) {
             StatCard(title: "Sessions", value: "\(viewModel.statsTotalSessions)",
                      icon: "figure.skating", color: .frostPrimary)
             StatCard(title: "Minutes on Ice", value: "\(viewModel.statsTotalMinutes)",
@@ -139,7 +141,7 @@ struct StatsView: View {
                 .foregroundColor(.frostTextPrimary)
 
             Text("Darker = more minutes that day.")
-                .font(.caption2)
+                .font(horizontalSizeClass == .regular ? .caption : .caption2)
                 .foregroundColor(.frostTextSecondary)
 
             ActivityHeatmap(
@@ -165,7 +167,7 @@ struct StatsView: View {
                     .font(.subheadline)
                     .foregroundColor(.frostTextSecondary)
                     .frame(maxWidth: .infinity)
-                    .frame(height: 150)
+                    .frame(height: horizontalSizeClass == .regular ? 200 : 150)
             } else {
                 Chart {
                     ForEach(viewModel.weeklyActivityStats) { data in
@@ -197,7 +199,7 @@ struct StatsView: View {
                             .foregroundStyle(Color.frostTextSecondary)
                     }
                 }
-                .frame(height: 150)
+                .frame(height: horizontalSizeClass == .regular ? 200 : 150)
             }
         }
         .padding()

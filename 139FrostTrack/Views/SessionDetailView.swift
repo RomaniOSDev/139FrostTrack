@@ -22,6 +22,7 @@ struct SessionDetailView: View {
                         actionsSection
                     }
                     .padding(.bottom, 40)
+                    .frostCenteredReadableContent()
                 }
             }
             .navigationTitle("Session Details")
@@ -37,6 +38,7 @@ struct SessionDetailView: View {
             .toolbarBackground(.visible, for: .navigationBar)
             .sheet(isPresented: $showEditSheet) {
                 AddSessionView(viewModel: viewModel, editingSession: session)
+                    .frostSheetPresentation()
             }
             .alert("Delete Session?", isPresented: $showDeleteConfirmation) {
                 Button("Delete", role: .destructive) {
@@ -48,6 +50,7 @@ struct SessionDetailView: View {
                 Text("This action cannot be undone.")
             }
         }
+        .navigationViewStyle(.stack)
     }
 
     // MARK: - Header
