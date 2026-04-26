@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct SessionDetailView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     let session: IceSession
     @Environment(\.dismiss) private var dismiss
@@ -21,6 +22,7 @@ struct SessionDetailView: View {
                         notesSection
                         actionsSection
                     }
+                    .padding(.top, horizontalSizeClass == .regular ? 12 : 8)
                     .padding(.bottom, 40)
                     .frostCenteredReadableContent()
                 }

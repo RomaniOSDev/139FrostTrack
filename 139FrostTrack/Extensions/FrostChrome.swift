@@ -170,6 +170,16 @@ enum FrostLayout {
     static let readableContentMaxWidth: CGFloat = 720
     static let formMaxWidth: CGFloat = 600
 
+    /// Minimum space from the physical screen (or sheet) edge to the content column — avoids flush layouts on iPad.
+    static func screenEdgeInset(horizontalSizeClass: UserInterfaceSizeClass?) -> CGFloat {
+        horizontalSizeClass == .regular ? 32 : 16
+    }
+
+    /// Extra horizontal padding *inside* the max-width column (in addition to `screenEdgeInset`).
+    static func contentGutter(horizontalSizeClass: UserInterfaceSizeClass?) -> CGFloat {
+        horizontalSizeClass == .regular ? 8 : 0
+    }
+
     static func statGridColumns(horizontalSizeClass: UserInterfaceSizeClass?) -> [GridItem] {
         if horizontalSizeClass == .regular {
             return [
@@ -191,11 +201,14 @@ struct FrostCenteredReadableContent: ViewModifier {
     var maxWidth: CGFloat
 
     func body(content: Content) -> some View {
-        HStack(alignment: .top, spacing: 0) {
-            Spacer(minLength: 0)
+        let edge = FrostLayout.screenEdgeInset(horizontalSizeClass: horizontalSizeClass)
+        let gutter = FrostLayout.contentGutter(horizontalSizeClass: horizontalSizeClass)
+        return HStack(alignment: .top, spacing: 0) {
+            Spacer(minLength: edge)
             content
                 .frame(maxWidth: horizontalSizeClass == .regular ? maxWidth : .infinity, alignment: .top)
-            Spacer(minLength: 0)
+                .padding(.horizontal, gutter)
+            Spacer(minLength: edge)
         }
     }
 }
@@ -204,11 +217,13 @@ struct FrostConstrainedFormLayout: ViewModifier {
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
     func body(content: Content) -> some View {
-        HStack(alignment: .top, spacing: 0) {
-            Spacer(minLength: 0)
+        let edge = FrostLayout.screenEdgeInset(horizontalSizeClass: horizontalSizeClass)
+        return HStack(alignment: .top, spacing: 0) {
+            Spacer(minLength: edge)
             content
                 .frame(maxWidth: horizontalSizeClass == .regular ? FrostLayout.formMaxWidth : .infinity)
-            Spacer(minLength: 0)
+                .padding(.horizontal, horizontalSizeClass == .regular ? 4 : 0)
+            Spacer(minLength: edge)
         }
     }
 }

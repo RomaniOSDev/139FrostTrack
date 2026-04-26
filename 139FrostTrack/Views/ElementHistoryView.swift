@@ -2,6 +2,7 @@ import SwiftUI
 import Charts
 
 struct ElementHistoryView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     @State private var selectedName: String = ""
 
@@ -14,7 +15,7 @@ struct ElementHistoryView: View {
                     .font(.subheadline)
                     .foregroundColor(.frostTextSecondary)
                     .multilineTextAlignment(.center)
-                    .padding()
+                    .padding(horizontalSizeClass == .regular ? 28 : 20)
                     .frostCenteredReadableContent()
             } else {
                 ScrollView(showsIndicators: false) {
@@ -39,7 +40,8 @@ struct ElementHistoryView: View {
                             listSection
                         }
                     }
-                    .padding()
+                    .padding(.horizontal, horizontalSizeClass == .regular ? 20 : 16)
+                    .padding(.vertical, 16)
                     .frostCenteredReadableContent()
                 }
             }

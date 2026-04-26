@@ -2,6 +2,7 @@ import SwiftUI
 import Combine
 
 struct AddSessionView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     @Environment(\.dismiss) private var dismiss
 
@@ -48,6 +49,7 @@ struct AddSessionView: View {
                 .foregroundColor(.frostTextPrimary)
                 .frostConstrainedFormLayout()
             }
+            .padding(.vertical, horizontalSizeClass == .regular ? 12 : 8)
             .navigationTitle(isEditing ? "Edit Session" : "New Session")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

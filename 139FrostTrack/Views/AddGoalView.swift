@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct AddGoalView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     @Environment(\.dismiss) private var dismiss
 
@@ -61,6 +62,7 @@ struct AddGoalView: View {
                 .foregroundColor(.frostTextPrimary)
                 .frostConstrainedFormLayout()
             }
+            .padding(.vertical, horizontalSizeClass == .regular ? 12 : 8)
             .navigationTitle("New Goal")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

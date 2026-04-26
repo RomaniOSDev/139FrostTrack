@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct RecordsView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     @State private var showAddRecord = false
 
@@ -43,7 +44,8 @@ struct RecordsView: View {
                             .frostProminentCapsule()
                         }
                     }
-                    .padding()
+                    .padding(.horizontal, horizontalSizeClass == .regular ? 20 : 16)
+                    .padding(.vertical, 16)
                     .frostCenteredReadableContent()
                 }
             }

@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct AddRecordView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @ObservedObject var viewModel: FrostTrackViewModel
     @Environment(\.dismiss) private var dismiss
 
@@ -44,6 +45,7 @@ struct AddRecordView: View {
                 .foregroundColor(.frostTextPrimary)
                 .frostConstrainedFormLayout()
             }
+            .padding(.vertical, horizontalSizeClass == .regular ? 12 : 8)
             .navigationTitle("New Record")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

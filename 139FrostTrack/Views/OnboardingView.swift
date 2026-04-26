@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct OnboardingView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @Binding var hasCompletedOnboarding: Bool
 
     @State private var page = 0
@@ -99,7 +100,7 @@ struct OnboardingView: View {
                     .font(.body)
                     .multilineTextAlignment(.center)
                     .foregroundColor(.frostTextSecondary)
-                    .padding(.horizontal, 28)
+                    .padding(.horizontal, horizontalSizeClass == .regular ? 32 : 28)
                     .lineSpacing(4)
             }
 
@@ -148,7 +149,7 @@ struct OnboardingView: View {
                     .padding(.vertical, 16)
                     .frostProminentCapsule()
             }
-            .padding(.horizontal, 24)
+            .padding(.horizontal, horizontalSizeClass == .regular ? 28 : 24)
         }
         .padding(.vertical, 28)
         .padding(.bottom, 12)
@@ -177,7 +178,7 @@ struct OnboardingView: View {
                 )
                 .shadow(color: .black.opacity(0.25), radius: 20, y: -4)
         )
-        .padding(.horizontal, 12)
+        .padding(.horizontal, horizontalSizeClass == .regular ? 20 : 12)
     }
 
     private func completeOnboarding() {

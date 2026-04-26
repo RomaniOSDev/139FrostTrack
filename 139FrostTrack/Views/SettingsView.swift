@@ -3,6 +3,8 @@ import StoreKit
 import UIKit
 
 struct SettingsView: View {
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -28,7 +30,8 @@ struct SettingsView: View {
                             action: openTermsOfService
                         )
                     }
-                    .padding(16)
+                    .padding(.horizontal, horizontalSizeClass == .regular ? 24 : 20)
+                    .padding(.vertical, horizontalSizeClass == .regular ? 20 : 16)
                     .frostCenteredReadableContent()
                 }
             }

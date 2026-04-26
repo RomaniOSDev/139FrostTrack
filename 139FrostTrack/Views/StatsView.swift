@@ -37,6 +37,7 @@ struct StatsView: View {
                         }
                         .padding(.horizontal)
                     }
+                    .padding(.top, horizontalSizeClass == .regular ? 12 : 8)
                     .padding(.bottom, 40)
                     .frostCenteredReadableContent()
                 }

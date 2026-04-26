@@ -12,7 +12,13 @@ struct HomeView: View {
 
     private var weekBarHeight: CGFloat { horizontalSizeClass == .regular ? 56 : 44 }
     private var todayProgressRing: CGFloat { horizontalSizeClass == .regular ? 64 : 56 }
-    private var fabTrailing: CGFloat { horizontalSizeClass == .regular ? 32 : 16 }
+    private var homeBodyHorizontalPadding: CGFloat {
+        horizontalSizeClass == .regular ? 24 : 16
+    }
+
+    private var heroTextHorizontalPadding: CGFloat {
+        horizontalSizeClass == .regular ? 28 : 20
+    }
 
     private var greeting: String {
         let hour = Calendar.current.component(.hour, from: Date())
@@ -38,7 +44,7 @@ struct HomeView: View {
                             goalsPreviewSection
                             recentSessionsSection
                         }
-                        .padding(.horizontal, 16)
+                        .padding(.horizontal, homeBodyHorizontalPadding)
                         .padding(.top, 8)
                         .padding(.bottom, 100)
                     }
@@ -46,6 +52,7 @@ struct HomeView: View {
                 }
 
                 logSessionButton
+                    .padding(.horizontal)
             }
             .navigationBarTitleDisplayMode(.inline)
             .toolbarBackground(.hidden, for: .navigationBar)
@@ -97,7 +104,7 @@ struct HomeView: View {
                 }
                 .foregroundColor(.frostPrimary.opacity(0.95))
             }
-            .padding(.horizontal, 20)
+            .padding(.horizontal, heroTextHorizontalPadding)
             .padding(.bottom, 24)
         }
         .frame(maxWidth: .infinity)
@@ -386,21 +393,25 @@ struct HomeView: View {
     // MARK: - FAB
 
     private var logSessionButton: some View {
-        Button {
-            showAddSession = true
-        } label: {
-            HStack(spacing: 10) {
-                Image(systemName: "plus.circle.fill")
-                    .font(.title2)
-                Text("Log session")
-                    .font(.headline.weight(.semibold))
+        HStack(alignment: .center, spacing: 0) {
+            Spacer(minLength: 0)
+            Button {
+                showAddSession = true
+            } label: {
+                HStack(spacing: 10) {
+                    Image(systemName: "plus.circle.fill")
+                        .font(.title2)
+                    Text("Log session")
+                        .font(.headline.weight(.semibold))
+                }
+                .foregroundColor(Color(red: 0.02, green: 0.25, blue: 0.55))
+                .padding(.horizontal, 22)
+                .padding(.vertical, 14)
+                .frostProminentCapsule()
             }
-            .foregroundColor(Color(red: 0.02, green: 0.25, blue: 0.55))
-            .padding(.horizontal, 22)
-            .padding(.vertical, 14)
-            .frostProminentCapsule()
         }
-        .padding(.trailing, fabTrailing)
+        .frame(maxWidth: .infinity)
+        .padding(.trailing, FrostLayout.screenEdgeInset(horizontalSizeClass: horizontalSizeClass))
         .padding(.bottom, 12)
     }
 }
