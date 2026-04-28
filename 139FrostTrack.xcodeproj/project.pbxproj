@@ -46,7 +46,30 @@
 		303AB1732F937494003AE63D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 303AB1452F937494003AE63D /* Assets.xcassets */; };
 		303AB1752F937494003AE63D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB1492F937494003AE63D /* LaunchScreen.storyboard */; };
 		303AB1762F937494003AE63D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 303AB14B2F937494003AE63D /* Main.storyboard */; };
+		30D287622FA1444F008D5BDC /* AlamofireDynamic in Embed Frameworks */ = {isa = PBXBuildFile; productRef = 37816C2C2FA0D3540013112F /* AlamofireDynamic */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		37816C2D2FA0D3540013112F /* AlamofireDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 37816C2C2FA0D3540013112F /* AlamofireDynamic */; };
+		37816C302FA0D35D0013112F /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 37816C2F2FA0D35D0013112F /* AppsFlyerLib-Static */; };
+		37816C342FA0D3F60013112F /* FrostTrackTFDUpdateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C332FA0D3F50013112F /* FrostTrackTFDUpdateManager.swift */; };
+		37816C362FA0D4250013112F /* FrostTrackTFDService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C352FA0D4100013112F /* FrostTrackTFDService.swift */; };
+		37816C382FA0D4430013112F /* FrostTrackTFDModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C372FA0D4380013112F /* FrostTrackTFDModel.swift */; };
+		37816C3A2FA0D45D0013112F /* FrostTrackTFDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C392FA0D4590013112F /* FrostTrackTFDView.swift */; };
+		37816C3C2FA0D4BF0013112F /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C3B2FA0D4BF0013112F /* MainView.swift */; };
+		37816C3E2FA0D4F50013112F /* FrostTrackTFDLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37816C3D2FA0D4F10013112F /* FrostTrackTFDLoadingView.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		30D287632FA1444F008D5BDC /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				30D287622FA1444F008D5BDC /* AlamofireDynamic in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		0D0FDC8B8E252F9149B2B3D9 /* Pods_139FrostTrack.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_139FrostTrack.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -91,6 +114,13 @@
 		303AB14C2F937494003AE63D /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		303AB14D2F937494003AE63D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		30543BB22F911D9E000323B9 /* 139FrostTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 139FrostTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		37816C312FA0D37A0013112F /* 139FrostTrack.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = 139FrostTrack.entitlements; sourceTree = "<group>"; };
+		37816C332FA0D3F50013112F /* FrostTrackTFDUpdateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackTFDUpdateManager.swift; sourceTree = "<group>"; };
+		37816C352FA0D4100013112F /* FrostTrackTFDService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackTFDService.swift; sourceTree = "<group>"; };
+		37816C372FA0D4380013112F /* FrostTrackTFDModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackTFDModel.swift; sourceTree = "<group>"; };
+		37816C392FA0D4590013112F /* FrostTrackTFDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackTFDView.swift; sourceTree = "<group>"; };
+		37816C3B2FA0D4BF0013112F /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		37816C3D2FA0D4F10013112F /* FrostTrackTFDLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostTrackTFDLoadingView.swift; sourceTree = "<group>"; };
 		628ABD46F1829EE9973068D0 /* Pods-139FrostTrack.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-139FrostTrack.release.xcconfig"; path = "Target Support Files/Pods-139FrostTrack/Pods-139FrostTrack.release.xcconfig"; sourceTree = "<group>"; };
 		805A1C8B0AE2A620EC9F285A /* Pods-139FrostTrack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-139FrostTrack.debug.xcconfig"; path = "Target Support Files/Pods-139FrostTrack/Pods-139FrostTrack.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -100,6 +130,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				37816C2D2FA0D3540013112F /* AlamofireDynamic in Frameworks */,
+				37816C302FA0D35D0013112F /* AppsFlyerLib-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -123,6 +155,7 @@
 		303AB1292F937494003AE63D /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
+				37816C322FA0D3CC0013112F /* Completer */,
 				303AB1272F937494003AE63D /* Color+Frost.swift */,
 				303AB1282F937494003AE63D /* FrostChrome.swift */,
 			);
@@ -158,6 +191,8 @@
 		303AB1432F937494003AE63D /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				37816C3D2FA0D4F10013112F /* FrostTrackTFDLoadingView.swift */,
+				37816C392FA0D4590013112F /* FrostTrackTFDView.swift */,
 				303AB1382F937494003AE63D /* AddGoalView.swift */,
 				303AB1392F937494003AE63D /* AddRecordView.swift */,
 				303AB13A2F937494003AE63D /* AddSessionView.swift */,
@@ -169,6 +204,7 @@
 				303AB1402F937494003AE63D /* SessionDetailView.swift */,
 				303AB1412F937494003AE63D /* SettingsView.swift */,
 				303AB1422F937494003AE63D /* StatsView.swift */,
+				37816C3B2FA0D4BF0013112F /* MainView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -176,6 +212,7 @@
 		303AB14E2F937494003AE63D /* 139FrostTrack */ = {
 			isa = PBXGroup;
 			children = (
+				37816C312FA0D37A0013112F /* 139FrostTrack.entitlements */,
 				303AB1262F937494003AE63D /* Components */,
 				303AB1292F937494003AE63D /* Extensions */,
 				303AB1352F937494003AE63D /* Models */,
@@ -211,6 +248,16 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		37816C322FA0D3CC0013112F /* Completer */ = {
+			isa = PBXGroup;
+			children = (
+				37816C372FA0D4380013112F /* FrostTrackTFDModel.swift */,
+				37816C352FA0D4100013112F /* FrostTrackTFDService.swift */,
+				37816C332FA0D3F50013112F /* FrostTrackTFDUpdateManager.swift */,
+			);
+			path = Completer;
+			sourceTree = "<group>";
+		};
 		834F382B1F43C43401FE3FFE /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -239,6 +286,7 @@
 				30543BAE2F911D9E000323B9 /* Sources */,
 				30543BAF2F911D9E000323B9 /* Frameworks */,
 				30543BB02F911D9E000323B9 /* Resources */,
+				30D287632FA1444F008D5BDC /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -273,6 +321,10 @@
 				Base,
 			);
 			mainGroup = 30543BA92F911D9E000323B9;
+			packageReferences = (
+				37816C2B2FA0D3540013112F /* XCRemoteSwiftPackageReference "Alamofire" */,
+				37816C2E2FA0D35D0013112F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
+			);
 			productRefGroup = 30543BB32F911D9E000323B9 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -331,6 +383,7 @@
 				303AB1522F937494003AE63D /* GoalCard.swift in Sources */,
 				303AB1532F937494003AE63D /* RecordCard.swift in Sources */,
 				303AB1542F937494003AE63D /* SessionCard.swift in Sources */,
+				37816C3A2FA0D45D0013112F /* FrostTrackTFDView.swift in Sources */,
 				303AB1552F937494003AE63D /* StatCard.swift in Sources */,
 				303AB1562F937494003AE63D /* Color+Frost.swift in Sources */,
 				303AB1572F937494003AE63D /* FrostChrome.swift in Sources */,
@@ -341,10 +394,14 @@
 				303AB15C2F937494003AE63D /* IceGoal.swift in Sources */,
 				303AB15D2F937494003AE63D /* IceRecord.swift in Sources */,
 				303AB15E2F937494003AE63D /* IceSession.swift in Sources */,
+				37816C3C2FA0D4BF0013112F /* MainView.swift in Sources */,
 				303AB15F2F937494003AE63D /* IceVenueType.swift in Sources */,
 				303AB1602F937494003AE63D /* JumpType.swift in Sources */,
+				37816C342FA0D3F60013112F /* FrostTrackTFDUpdateManager.swift in Sources */,
 				303AB1612F937494003AE63D /* SportType.swift in Sources */,
 				303AB1622F937494003AE63D /* TrainingTemplate.swift in Sources */,
+				37816C382FA0D4430013112F /* FrostTrackTFDModel.swift in Sources */,
+				37816C362FA0D4250013112F /* FrostTrackTFDService.swift in Sources */,
 				303AB1632F937494003AE63D /* FrostTrackViewModel.swift in Sources */,
 				303AB1642F937494003AE63D /* AddGoalView.swift in Sources */,
 				303AB1652F937494003AE63D /* AddRecordView.swift in Sources */,
@@ -353,6 +410,7 @@
 				303AB1682F937494003AE63D /* GoalsView.swift in Sources */,
 				303AB1692F937494003AE63D /* HomeView.swift in Sources */,
 				303AB16A2F937494003AE63D /* OnboardingView.swift in Sources */,
+				37816C3E2FA0D4F50013112F /* FrostTrackTFDLoadingView.swift in Sources */,
 				303AB16B2F937494003AE63D /* RecordsView.swift in Sources */,
 				303AB16C2F937494003AE63D /* SessionDetailView.swift in Sources */,
 				303AB16D2F937494003AE63D /* SettingsView.swift in Sources */,
@@ -392,8 +450,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 139FrostTrack/139FrostTrack.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 139FrostTrack/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "FrostTrack: Skating sessions";
@@ -407,7 +466,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jon.fr0sttr3cksk9t4ngs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -430,8 +489,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 139FrostTrack/139FrostTrack.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 139FrostTrack/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "FrostTrack: Skating sessions";
@@ -445,7 +505,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jon.fr0sttr3cksk9t4ngs;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -603,6 +663,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		37816C2B2FA0D3540013112F /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.11.2;
+			};
+		};
+		37816C2E2FA0D35D0013112F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.18.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		37816C2C2FA0D3540013112F /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 37816C2B2FA0D3540013112F /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+		37816C2F2FA0D35D0013112F /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 37816C2E2FA0D35D0013112F /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 30543BAA2F911D9E000323B9 /* Project object */;
 }
